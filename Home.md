@@ -15,3 +15,4 @@ To run this project follow the below process 👍
    `java -jar mlib/com.flop.client@1.0.jar`
 
 That's All. Thank You.
+You can check my bangla blog  [Java 9 and JPMS](https://jugbd.org/2018/02/28/java-9-and-introduction-to-jpams/)
